@@ -1,0 +1,13 @@
+{
+  "name": "prototype-studio",
+  "owner": { "name": "Prototype Studio" },
+  "description": "Customer prototypes for business analysts",
+  "allowCrossMarketplaceDependenciesOn": ["claude-plugins-official"],
+  "plugins": [
+    {
+      "name": "prototype-studio",
+      "source": "./plugins/prototype-studio",
+      "description": "Guides a business analyst from customer use case to a designed, clickable prototype on a live link."
+    }
+  ]
+}

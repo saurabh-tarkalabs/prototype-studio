@@ -1,0 +1,20 @@
+{
+  "description": "Records when frontend-design and Claude Design are used, so the gates can check it",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Skill",
+        "hooks": [
+          { "type": "command", "command": "node", "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/log-skill.mjs"], "timeout": 10 }
+        ]
+      }
+    ],
+    "UserPromptExpansion": [
+      {
+        "hooks": [
+          { "type": "command", "command": "node", "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/log-skill.mjs"], "timeout": 10 }
+        ]
+      }
+    ]
+  }
+}

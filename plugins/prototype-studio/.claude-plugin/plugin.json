@@ -1,0 +1,7 @@
+{
+  "name": "prototype-studio",
+  "version": "0.1.0",
+  "description": "Guides a business analyst from customer use case to a designed, clickable prototype on a live link.",
+  "author": { "name": "Prototype Studio" },
+  "dependencies": [{ "name": "frontend-design", "marketplace": "claude-plugins-official" }]
+}
