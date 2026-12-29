@@ -13,10 +13,13 @@ Set up Prototype Studio for me. I'm a business analyst, not a developer, so run 
    claude plugin marketplace add saurabh-tarkalabs/prototype-studio
    claude plugin install prototype-studio@prototype-studio
    If a marketplace or plugin is already there, carry on.
-3. Run "claude plugin list" and check that frontend-design and prototype-studio are both enabled.
-4. Then tell me to type these two lines, one after the other:
-   /reload-plugins
+3. Get the latest version:
+   claude plugin marketplace update prototype-studio
+   claude plugin update prototype-studio@prototype-studio
+4. Run "claude plugin list" and check that frontend-design is enabled, and that prototype-studio is enabled at version 0.2.0 or later.
+5. Then tell me to close and reopen Claude Code in this folder, and type:
    /prototype-studio:prototype
 ```
 
 For the next customer, open the same folder and type `/prototype-studio:prototype`.
+To get a new version later, paste the prompt again.
