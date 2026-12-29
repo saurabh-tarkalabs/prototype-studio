@@ -11,4 +11,4 @@
   - Write the implementation plan in `docs/plans/` before writing code.
   - Prototype Studio (`/prototype-studio:prototype`) controls the steps. Do not edit `.studio/state.json`.
   - Use invented data only. Keep it in `src/data/`. Never use real people, accounts or secrets.
-  - Reuse the shadcn/ui components in `src/components/ui/` and the colour tokens in `src/index.css`.
+  - Follow `docs/ui-kit.md`: use its components in `src/components/ui/` and the tokens in `src/index.css`.
