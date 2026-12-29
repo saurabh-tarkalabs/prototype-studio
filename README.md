@@ -5,7 +5,8 @@ on a live link.
 
 1. **Discovery:** Claude asks questions until the use case and workflow are clear.
 2. **Design:** the look is agreed, then the screens are drawn. Uses frontend-design and Claude Design.
-3. **Build:** a clickable React, Tailwind and shadcn/ui prototype with invented data.
+3. **Build:** a clickable React, Tailwind and shadcn/ui prototype with invented data, using the components
+   of our Figma kit ([UI kit guide](plugins/prototype-studio/template/docs/ui-kit.md)).
 4. **Deploy:** published to a new Firebase project in the analyst's own Google account.
 
 Analysts start with [the setup prompt](ANALYST_PROMPT.md). To install it yourself:

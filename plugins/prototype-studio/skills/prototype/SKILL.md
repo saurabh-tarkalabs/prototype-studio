@@ -13,6 +13,8 @@ unless this skill says the analyst must. Use plain words and explain in terms of
 - **Follow the steps in order.** `studio.mjs` checks each one. If it refuses, fix the cause it names.
   Never edit `.studio/state.json` or the skill log to get past it.
 - **frontend-design and Claude Design are both mandatory**, even if the analyst wants to go faster.
+- **Every screen uses the team's UI kit.** `docs/ui-kit.md` in the project lists its components and
+  ready-made screens. A customer's brand changes colours, fonts and corners, not the components.
 - **Only the analyst approves.** Finish `brief`, `design` and `review` only after they clearly say yes
   in chat to what you just showed them. Silence or a change request is not a yes.
 - **Invented data only.** If the analyst shares real customer records, don't copy them into any file.
